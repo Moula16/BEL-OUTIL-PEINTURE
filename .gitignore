@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.local/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+# Private originals and local management tools must never be published
+local-private/
+local-tools/
+local-tools/**
+*.zip
+*.tmp-*
+local-tools/**/node_modules/
+local-tools/**/dist-installer/

@@ -1,0 +1,416 @@
+[
+  {
+    "code": "01",
+    "nameFr": "Adrar",
+    "nameAr": "أدرار",
+    "communeCount": 16
+  },
+  {
+    "code": "02",
+    "nameFr": "Chlef",
+    "nameAr": "الشلف",
+    "communeCount": 35
+  },
+  {
+    "code": "03",
+    "nameFr": "Laghouat",
+    "nameAr": "الاغواط",
+    "communeCount": 12
+  },
+  {
+    "code": "04",
+    "nameFr": "Oum El Bouaghi",
+    "nameAr": "أم البواقى",
+    "communeCount": 29
+  },
+  {
+    "code": "05",
+    "nameFr": "Batna",
+    "nameAr": "باتنة",
+    "communeCount": 53
+  },
+  {
+    "code": "06",
+    "nameFr": "Bejaïa",
+    "nameAr": "بجاية",
+    "communeCount": 52
+  },
+  {
+    "code": "07",
+    "nameFr": "Biskra",
+    "nameAr": "بسكرة",
+    "communeCount": 22
+  },
+  {
+    "code": "08",
+    "nameFr": "Béchar",
+    "nameAr": "بشار",
+    "communeCount": 11
+  },
+  {
+    "code": "09",
+    "nameFr": "Blida",
+    "nameAr": "البليدة",
+    "communeCount": 25
+  },
+  {
+    "code": "10",
+    "nameFr": "Bouira",
+    "nameAr": "البويرة",
+    "communeCount": 45
+  },
+  {
+    "code": "11",
+    "nameFr": "Tamanghasset",
+    "nameAr": "تامنغست",
+    "communeCount": 5
+  },
+  {
+    "code": "12",
+    "nameFr": "Tebessa",
+    "nameAr": "تبسة",
+    "communeCount": 24
+  },
+  {
+    "code": "13",
+    "nameFr": "Tlemcen",
+    "nameAr": "تلمسان",
+    "communeCount": 49
+  },
+  {
+    "code": "14",
+    "nameFr": "Tiaret",
+    "nameAr": "تيارت",
+    "communeCount": 36
+  },
+  {
+    "code": "15",
+    "nameFr": "Tizi Ouzou",
+    "nameAr": "تيزى وزو",
+    "communeCount": 67
+  },
+  {
+    "code": "16",
+    "nameFr": "Alger",
+    "nameAr": "الجزائر",
+    "communeCount": 57
+  },
+  {
+    "code": "17",
+    "nameFr": "Djelfa",
+    "nameAr": "الجلفة",
+    "communeCount": 18
+  },
+  {
+    "code": "18",
+    "nameFr": "Jijel",
+    "nameAr": "جيجل",
+    "communeCount": 28
+  },
+  {
+    "code": "19",
+    "nameFr": "Sétif",
+    "nameAr": "سطيف",
+    "communeCount": 60
+  },
+  {
+    "code": "20",
+    "nameFr": "Saïda",
+    "nameAr": "سعيدة",
+    "communeCount": 16
+  },
+  {
+    "code": "21",
+    "nameFr": "Skikda",
+    "nameAr": "سكيكدة",
+    "communeCount": 38
+  },
+  {
+    "code": "22",
+    "nameFr": "Sidi Bel Abbès",
+    "nameAr": "سيدى بلعباس",
+    "communeCount": 52
+  },
+  {
+    "code": "23",
+    "nameFr": "Annaba",
+    "nameAr": "عنابة",
+    "communeCount": 12
+  },
+  {
+    "code": "24",
+    "nameFr": "Guelma",
+    "nameAr": "قالمة",
+    "communeCount": 34
+  },
+  {
+    "code": "25",
+    "nameFr": "Constantine",
+    "nameAr": "قسنطينة",
+    "communeCount": 12
+  },
+  {
+    "code": "26",
+    "nameFr": "Médéa",
+    "nameAr": "المدية",
+    "communeCount": 43
+  },
+  {
+    "code": "27",
+    "nameFr": "Mostaganem",
+    "nameAr": "مستغانم",
+    "communeCount": 32
+  },
+  {
+    "code": "28",
+    "nameFr": "M'Sila",
+    "nameAr": "المسيلة",
+    "communeCount": 24
+  },
+  {
+    "code": "29",
+    "nameFr": "Mascara",
+    "nameAr": "معسكر",
+    "communeCount": 47
+  },
+  {
+    "code": "30",
+    "nameFr": "Ouargla",
+    "nameAr": "ورقلة",
+    "communeCount": 7
+  },
+  {
+    "code": "31",
+    "nameFr": "Oran",
+    "nameAr": "وهران",
+    "communeCount": 26
+  },
+  {
+    "code": "32",
+    "nameFr": "El Bayadh",
+    "nameAr": "البيض",
+    "communeCount": 15
+  },
+  {
+    "code": "33",
+    "nameFr": "Illizi",
+    "nameAr": "ايليزى",
+    "communeCount": 4
+  },
+  {
+    "code": "34",
+    "nameFr": "Bordj Bou Arréridj",
+    "nameAr": "برج بوعريريج",
+    "communeCount": 34
+  },
+  {
+    "code": "35",
+    "nameFr": "Boumerdes",
+    "nameAr": "بومرداس",
+    "communeCount": 32
+  },
+  {
+    "code": "36",
+    "nameFr": "El Tarf",
+    "nameAr": "الطارف",
+    "communeCount": 24
+  },
+  {
+    "code": "37",
+    "nameFr": "Tindouf",
+    "nameAr": "تندوف",
+    "communeCount": 2
+  },
+  {
+    "code": "38",
+    "nameFr": "Tissemsilt",
+    "nameAr": "تيسمسيلت",
+    "communeCount": 22
+  },
+  {
+    "code": "39",
+    "nameFr": "El Oued",
+    "nameAr": "الوادى",
+    "communeCount": 22
+  },
+  {
+    "code": "40",
+    "nameFr": "Khenchela",
+    "nameAr": "خنشلة",
+    "communeCount": 21
+  },
+  {
+    "code": "41",
+    "nameFr": "Souk Ahras",
+    "nameAr": "سوق أهراس",
+    "communeCount": 26
+  },
+  {
+    "code": "42",
+    "nameFr": "Tipaza",
+    "nameAr": "تيبازة",
+    "communeCount": 28
+  },
+  {
+    "code": "43",
+    "nameFr": "Mila",
+    "nameAr": "ميلة",
+    "communeCount": 32
+  },
+  {
+    "code": "44",
+    "nameFr": "Aïn Defla",
+    "nameAr": "عين الدفلى",
+    "communeCount": 36
+  },
+  {
+    "code": "45",
+    "nameFr": "Naama",
+    "nameAr": "النعامة",
+    "communeCount": 12
+  },
+  {
+    "code": "46",
+    "nameFr": "Aïn Temouchent",
+    "nameAr": "عين تموشنت",
+    "communeCount": 28
+  },
+  {
+    "code": "47",
+    "nameFr": "Ghardaïa",
+    "nameAr": "غرداية",
+    "communeCount": 10
+  },
+  {
+    "code": "48",
+    "nameFr": "Relizane",
+    "nameAr": "غليزان",
+    "communeCount": 38
+  },
+  {
+    "code": "49",
+    "nameFr": "Timimoun",
+    "nameAr": "تيميمون",
+    "communeCount": 10
+  },
+  {
+    "code": "50",
+    "nameFr": "Bordj Badji Mokhtar",
+    "nameAr": "برج باجي مختار",
+    "communeCount": 2
+  },
+  {
+    "code": "51",
+    "nameFr": "Ouled Djellal",
+    "nameAr": "أولاد جلال",
+    "communeCount": 6
+  },
+  {
+    "code": "52",
+    "nameFr": "Béni Abbès",
+    "nameAr": "بني عباس",
+    "communeCount": 10
+  },
+  {
+    "code": "53",
+    "nameFr": "In Salah",
+    "nameAr": "إن صالح",
+    "communeCount": 3
+  },
+  {
+    "code": "54",
+    "nameFr": "In Guezzam",
+    "nameAr": "إن قزام",
+    "communeCount": 2
+  },
+  {
+    "code": "55",
+    "nameFr": "Touggourt",
+    "nameAr": "توقرت",
+    "communeCount": 14
+  },
+  {
+    "code": "56",
+    "nameFr": "Djanet",
+    "nameAr": "جانت",
+    "communeCount": 2
+  },
+  {
+    "code": "57",
+    "nameFr": "El M'Ghaier",
+    "nameAr": "المغير",
+    "communeCount": 8
+  },
+  {
+    "code": "58",
+    "nameFr": "El Meniaa",
+    "nameAr": "المنيعة",
+    "communeCount": 3
+  },
+  {
+    "code": "59",
+    "nameFr": "Aflou",
+    "nameAr": "أفلو",
+    "communeCount": 12
+  },
+  {
+    "code": "60",
+    "nameFr": "Barika",
+    "nameAr": "بريكة",
+    "communeCount": 8
+  },
+  {
+    "code": "61",
+    "nameFr": "El Kantara",
+    "nameAr": "القنطرة",
+    "communeCount": 5
+  },
+  {
+    "code": "62",
+    "nameFr": "Bir El Ater",
+    "nameAr": "بئر العاتر",
+    "communeCount": 4
+  },
+  {
+    "code": "63",
+    "nameFr": "El Aricha",
+    "nameAr": "العريشة",
+    "communeCount": 4
+  },
+  {
+    "code": "64",
+    "nameFr": "Ksar Chellala",
+    "nameAr": "قصر الشلالة",
+    "communeCount": 6
+  },
+  {
+    "code": "65",
+    "nameFr": "Aïn Ouessara",
+    "nameAr": "عين وسارة",
+    "communeCount": 10
+  },
+  {
+    "code": "66",
+    "nameFr": "Messaad",
+    "nameAr": "مسعد",
+    "communeCount": 8
+  },
+  {
+    "code": "67",
+    "nameFr": "Ksar El Boukhari",
+    "nameAr": "قصر البخاري",
+    "communeCount": 21
+  },
+  {
+    "code": "68",
+    "nameFr": "Bou Saâda",
+    "nameAr": "بوسعادة",
+    "communeCount": 23
+  },
+  {
+    "code": "69",
+    "nameFr": "El Abiodh Sidi Cheikh",
+    "nameAr": "الأبيض سيدي الشيخ",
+    "communeCount": 7
+  }
+]

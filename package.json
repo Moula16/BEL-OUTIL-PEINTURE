@@ -1,0 +1,13 @@
+{
+  "name": "le-grand-univers-de-la-peinture",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bilingual static storefront for LE GRAND UNIVERS DE LA PEINTURE",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

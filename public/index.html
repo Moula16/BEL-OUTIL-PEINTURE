@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142d4c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{STORE_NAME}}" data-site-meta="store-name">
+  <meta property="og:description" content="Outils et équipements de peinture — livraison gratuite dans les 69 wilayas d'Algérie.">
+  <meta property="og:locale" content="fr_DZ">
+  <meta property="og:locale:alternate" content="ar_DZ">
+  <meta name="description" content="{{STORE_NAME}} — outils et équipements de peinture, commande et livraison gratuite dans les 69 wilayas d'Algérie.">
+  <title>{{STORE_NAME}}</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="theme-light">
+  <div class="topline">
+    <div class="container topline-inner">
+      <span data-i18n="freeDelivery">Livraison gratuite dans toutes les wilayas d’Algérie</span>
+      <div class="topline-contact">
+        <a href="tel:+213556277881" data-site-phone>+213 556 277 881</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:atmanammari25@gmail.com" data-site-email>atmanammari25@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="{{STORE_NAME}}" data-site-brand>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img"><rect x="7" y="9" width="40" height="17" rx="6" fill="#f47d20"/><path d="M13 14h28" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/><path d="M47 17.5h7a2 2 0 0 1 2 2V33a2 2 0 0 1-2 2H34v6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="29" y="41" width="10" height="17" rx="4" fill="currentColor"/><path d="M9 33c5 0 6 5 11 5" fill="none" stroke="#f47d20" stroke-width="4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-copy">
+          <strong data-site-brand-line1>{{BRAND_LINE1}}</strong>
+          <em data-site-brand-line2>{{BRAND_LINE2}}</em>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <a href="#home" data-i18n="home">Accueil</a>
+        <a href="#products" data-i18n="allProducts">Tous les produits</a>
+        <a href="#categories" data-i18n="categories">Catégories</a>
+        <a href="#contact" data-i18n="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-action theme-toggle" id="themeToggle" type="button" aria-label="Changer le thème" title="Changer le thème">
+          <span class="theme-symbol" aria-hidden="true">☾</span>
+        </button>
+        <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">العربية</button>
+        <button class="cart-button" id="headerCart" type="button" aria-label="Ouvrir le panier">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
+          <span data-i18n="cart">Panier</span>
+          <b id="cartCount" class="cart-count">0</b>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
+    <div class="drawer-head">
+      <strong data-i18n="menu">Menu</strong>
+      <button class="icon-action" id="closeMenu" type="button" aria-label="Fermer">×</button>
+    </div>
+    <a href="#home" data-i18n="home">Accueil</a>
+    <a href="#products" data-i18n="allProducts">Tous les produits</a>
+    <a href="#categories" data-i18n="categories">Catégories</a>
+    <a href="#contact" data-i18n="contact">Contact</a>
+    <a href="#cart" data-i18n="cart">Panier</a>
+    <button class="drawer-setting" id="drawerLanguage" type="button">العربية</button>
+    <button class="drawer-setting" id="drawerTheme" type="button" data-i18n="toggleTheme">Mode sombre</button>
+  </aside>
+
+  <main id="app" tabindex="-1">
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i><span data-i18n="heroEyebrow">L’univers professionnel de la peinture</span></span>
+          <h1><span data-site-brand-line1>{{BRAND_LINE1}}</span><span class="orange-text" data-site-brand-line2>{{BRAND_LINE2}}</span></h1>
+          <p class="hero-description" data-i18n="heroText">Découvrez notre large gamme d’outils et d’équipements de peinture, où nous vous proposons une qualité supérieure, des prix compétitifs et un service à la hauteur de vos attentes.</p>
+          <div class="hero-points">
+            <span><b>01</b><span data-i18n="heroQuality">Qualité & choix</span></span>
+            <span><b>02</b><span data-i18n="heroPrice">Prix compétitifs</span></span>
+            <span><b>03</b><span data-i18n="heroService">Service de confiance</span></span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products"><span data-i18n="discoverProducts">Découvrir les produits</span><span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#contact" data-i18n="contactUs">Nous contacter</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="/assets/hero-illustration.svg" alt="" width="1440" height="960">
+            <div class="hero-image-label"><span class="pulse-dot"></span><span data-i18n="heroVisualLabel">Équipement & finition</span></div>
+          </div>
+          <div class="hero-stamp"><strong>69</strong><span data-i18n="wilayasShort">wilayas</span><small data-i18n="deliveryShort">Livraison offerte</small></div>
+          <div class="hero-swipe" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-kicker" data-i18n="browseBy">Parcourir</span><h2 data-i18n="shopCategories">Nos catégories</h2></div>
+          <a class="text-link" href="#products"><span data-i18n="seeAll">Voir tout</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading products-heading">
+          <div><span class="section-kicker" data-i18n="ourSelection">Notre sélection</span><h2 data-i18n="allProducts">Tous les produits</h2></div>
+          <span class="product-total" id="productTotal"></span>
+        </div>
+        <div class="catalog-toolbar">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+            <input type="search" id="productSearch" data-i18n-placeholder="searchPlaceholder" placeholder="Rechercher par nom ou code produit…" autocomplete="off">
+          </label>
+          <label class="select-field"><span data-i18n="filterCategory">Catégorie</span><select id="categoryFilter"><option value="all" data-i18n="allCategories">Toutes les catégories</option></select></label>
+          <label class="select-field"><span data-i18n="sortBy">Trier par</span><select id="sortSelect"><option value="default" data-i18n="defaultOrder">Ordre de la boutique</option><option value="price-asc" data-i18n="priceAsc">Prix croissant</option><option value="price-desc" data-i18n="priceDesc">Prix décroissant</option></select></label>
+        </div>
+        <div class="active-filters" id="activeFilters" hidden></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyProducts" hidden><div class="empty-mark"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></div><h3 data-i18n="noResults">Aucun produit trouvé</h3><p data-i18n="changeSearch">Essayez un autre nom ou une autre catégorie.</p></div>
+        <nav class="pagination" id="pagination" aria-label="Pagination des produits"></nav>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-panel">
+        <div class="contact-copy">
+          <span class="section-kicker" data-i18n="needHelp">Besoin d’aide ?</span>
+          <h2 data-i18n="contactTitle">Parlons de votre prochain projet.</h2>
+          <p data-i18n="contactText">Notre équipe est à votre disposition pour vous orienter et répondre à vos questions.</p>
+        </div>
+        <div class="contact-links">
+          <a href="https://wa.me/213556277881" target="_blank" rel="noopener" class="contact-link" data-site-whatsapp><span class="contact-icon whatsapp-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5z"/><path d="M9 9.2c.3 2.4 2.4 4.5 4.8 4.8l1.2-1.3-1.9-1-.8.6c-.7-.3-1.4-1-1.7-1.7l.6-.8-1-1.9z"/></svg></span><span><small>WhatsApp</small><strong data-site-phone-value>+213 556 277 881</strong></span><i>↗</i></a>
+          <a href="mailto:atmanammari25@gmail.com" class="contact-link" data-site-email-link><span class="contact-icon mail-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><span><small data-i18n="email">E-mail</small><strong data-site-email-value>atmanammari25@gmail.com</strong></span><i>↗</i></a>
+          <a href="tel:+213556277881" class="contact-link" data-site-phone-link><span class="contact-icon phone-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><small data-i18n="callUs">Appelez-nous</small><strong data-site-phone-value>+213 556 277 881</strong></span><i>↗</i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand-column">
+        <a class="brand footer-brand" href="#home" data-site-brand>
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" role="img"><rect x="7" y="9" width="40" height="17" rx="6" fill="#f47d20"/><path d="M13 14h28" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/><path d="M47 17.5h7a2 2 0 0 1 2 2V33a2 2 0 0 1-2 2H34v6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="29" y="41" width="10" height="17" rx="4" fill="currentColor"/><path d="M9 33c5 0 6 5 11 5" fill="none" stroke="#f47d20" stroke-width="4" stroke-linecap="round"/></svg></span>
+          <span class="brand-copy"><strong data-site-brand-line1>{{BRAND_LINE1}}</strong><em data-site-brand-line2>{{BRAND_LINE2}}</em></span>
+        </a>
+        <p data-i18n="footerBlurb">Votre partenaire pour les outils et équipements de peinture.</p>
+        <span class="footer-delivery"><span aria-hidden="true">✓</span><span data-i18n="freeDelivery">Livraison gratuite dans toutes les wilayas d’Algérie</span></span>
+      </div>
+      <div class="footer-column"><h3 data-i18n="quickLinks">Liens rapides</h3><a href="#home" data-i18n="home">Accueil</a><a href="#products" data-i18n="allProducts">Tous les produits</a><a href="#categories" data-i18n="categories">Catégories</a><a href="#contact" data-i18n="contact">Contact</a></div>
+      <div class="footer-column"><h3 data-i18n="contact">Contact</h3><a href="tel:+213556277881" data-site-phone>+213 556 277 881</a><a href="mailto:atmanammari25@gmail.com" data-site-email>atmanammari25@gmail.com</a><a href="https://wa.me/213556277881" target="_blank" rel="noopener" data-site-whatsapp>WhatsApp</a></div>
+      <div class="footer-column footer-payment"><h3 data-i18n="payment">Paiement</h3><span data-i18n="cashOnDelivery">Paiement à la livraison</span><span data-i18n="freeDelivery">Livraison gratuite dans toutes les wilayas d’Algérie</span></div>
+      <div class="footer-column footer-social-column"><h3 data-i18n="socialTitle">Suivez-nous</h3><div class="social-links" id="footerSocialLinks" aria-label="Réseaux sociaux"></div></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> <span data-site-store-name>{{STORE_NAME}}</span></span><span data-i18n="rights">Tous droits réservés.</span></div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden></div>
+  <section class="quick-modal" id="quickModal" role="dialog" aria-modal="true" aria-labelledby="quickTitle" hidden>
+    <button class="modal-close" id="closeQuick" type="button" aria-label="Fermer">×</button>
+    <div class="quick-content" id="quickContent"></div>
+  </section>
+  <section class="zoom-modal" id="zoomModal" role="dialog" aria-modal="true" aria-label="Zoom produit" hidden><button class="modal-close" id="closeZoom" type="button" aria-label="Fermer">×</button><img id="zoomImage" alt=""></section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p style="padding:24px;text-align:center">Activez JavaScript pour utiliser la boutique · يرجى تفعيل JavaScript لاستخدام المتجر.</p></noscript>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

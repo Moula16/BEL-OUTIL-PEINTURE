@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f4f82"/><stop offset="1" stop-color="#132f50"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfd8e3"/><stop offset=".5" stop-color="#f4f7fa"/><stop offset="1" stop-color="#b6c2d0"/></linearGradient></defs>
+<rect width="720" height="480" fill="url(#bg)"/>
+<g stroke="#ffffff" stroke-opacity=".06"><path d="M60 0V480"/><path d="M120 0V480"/><path d="M180 0V480"/><path d="M240 0V480"/><path d="M300 0V480"/><path d="M360 0V480"/><path d="M420 0V480"/><path d="M480 0V480"/><path d="M540 0V480"/><path d="M600 0V480"/><path d="M660 0V480"/><path d="M0 60H720"/><path d="M0 120H720"/><path d="M0 180H720"/><path d="M0 240H720"/><path d="M0 300H720"/><path d="M0 360H720"/><path d="M0 420H720"/></g>
+<circle cx="560" cy="120" r="150" fill="#f47d20" fill-opacity=".14"/><circle cx="130" cy="400" r="130" fill="#f47d20" fill-opacity=".1"/>
+<!-- roller -->
+<g transform="translate(70 70)"><rect x="0" y="0" width="300" height="86" rx="28" fill="#f47d20"/><rect x="18" y="14" width="250" height="14" rx="7" fill="#fff" fill-opacity=".35"/>
+<path d="M300 43h40a14 14 0 0 1 14 14v70a14 14 0 0 1-14 14H190v50" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="190" width="60" height="150" rx="22" fill="#fff"/><rect x="160" y="250" width="60" height="22" fill="#142d4c" fill-opacity=".18"/></g>
+<!-- brush -->
+<g transform="translate(470 120) rotate(14)"><rect x="30" y="0" width="64" height="190" rx="26" fill="#fff"/><rect x="18" y="170" width="88" height="46" rx="6" fill="url(#steel)"/>
+<path d="M18 216h88l-8 110a10 10 0 0 1-10 10H36a10 10 0 0 1-10-10z" fill="#f47d20"/><path d="M44 230v90M62 230v95M80 230v90" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/></g>
+<!-- putty knife -->
+<g transform="translate(395 285) rotate(-24)"><path d="M0 0h150l30 40-30 40H0z" fill="url(#steel)" stroke="#9fb0c3" stroke-width="3"/><rect x="150" y="26" width="120" height="28" rx="14" fill="#142d4c"/><rect x="170" y="32" width="70" height="8" rx="4" fill="#f47d20"/></g>
+</svg>
