@@ -713,7 +713,7 @@
       "priceCandidatesDzd": [],
       "stockQty": 1000,
       "availability": "available",
-      "minimumOrder": 10,
+      "minimumOrder": 6,
       "categoryId": "lis",
       "categoryName": "Lisseuses",
       "sortOrder": 30,
@@ -737,7 +737,7 @@
       "priceCandidatesDzd": [],
       "stockQty": 1000,
       "availability": "available",
-      "minimumOrder": 10,
+      "minimumOrder": 6,
       "categoryId": "lis",
       "categoryName": "Lisseuses",
       "sortOrder": 31,
@@ -761,7 +761,7 @@
       "priceCandidatesDzd": [],
       "stockQty": 1000,
       "availability": "available",
-      "minimumOrder": 10,
+      "minimumOrder": 6,
       "categoryId": "lis",
       "categoryName": "Lisseuses",
       "sortOrder": 32,
@@ -785,7 +785,7 @@
       "priceCandidatesDzd": [],
       "stockQty": 1000,
       "availability": "available",
-      "minimumOrder": 10,
+      "minimumOrder": 3,
       "categoryId": "lis",
       "categoryName": "Lisseuses",
       "sortOrder": 33,
@@ -1639,5 +1639,5 @@
       "sortOrder": 14
     }
   ],
-  "catalogVersion": "2026-12-04T22:55:14.638Z"
+  "catalogVersion": "2026-12-05T11:37:11.882Z"
 }
