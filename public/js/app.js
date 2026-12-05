@@ -498,6 +498,8 @@ async function downloadWatermarkedImage(){
     const ctx=canvas.getContext('2d');
     if(!ctx)throw new Error('Canvas is not available');
     // Elegant transparent text watermark — no background
+    // رسم صورة المنتج الأصلية على Canvas
+ctx.drawImage(image, 0, 0, width, height);
 const watermarkName = String(
   site.storeName || SITE_CONFIG.storeName || ''
 ).trim();
