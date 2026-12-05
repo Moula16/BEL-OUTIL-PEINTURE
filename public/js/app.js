@@ -497,7 +497,7 @@ async function downloadWatermarkedImage(){
     canvas.width=width;canvas.height=height;
     const ctx=canvas.getContext('2d');
     if(!ctx)throw new Error('Canvas is not available');
-    // Elegant text-only paint watermark
+    // Elegant transparent text watermark — no background
 const watermarkName = String(
   site.storeName || SITE_CONFIG.storeName || ''
 ).trim();
@@ -505,121 +505,60 @@ const watermarkName = String(
 if (watermarkName) {
   ctx.save();
 
-  let fontSize = Math.max(16, Math.min(42, width * 0.034));
+  let fontSize = Math.max(14, Math.min(38, width * 0.035));
   const brush = '🖌️';
-
+  const gap = fontSize * 0.35;
   const margin = width * 0.025;
-  const paddingX = fontSize * 0.75;
-  const paddingY = fontSize * 0.55;
-  const gap = fontSize * 0.38;
 
-  // Decorative typography
-  const setFonts = () => {
+  const measure = () => {
     ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", serif`;
+    const nameWidth = ctx.measureText(watermarkName).width;
+
+    ctx.font = `${fontSize}px "Segoe UI Emoji", sans-serif`;
+    const iconWidth = ctx.measureText(brush).width;
+
+    return { nameWidth, iconWidth, total: nameWidth + iconWidth * 2 + gap * 2 };
   };
 
-  setFonts();
+  let sizes = measure();
+  const maxWidth = width * 0.88;
 
-  const iconFont = ` ${Math.round(fontSize * 0.95)}px "Segoe UI Emoji", "Apple Color Emoji", sans-serif`;
-  ctx.font = iconFont;
-  const iconWidth = ctx.measureText(brush).width;
+  if (sizes.total > maxWidth) {
+    fontSize *= maxWidth / sizes.total;
+    sizes = measure();
+  }
 
-  setFonts();
-  const textWidth = ctx.measureText(watermarkName).width;
+  const totalWidth = sizes.total;
+  const x = Math.max(margin, width - totalWidth - margin);
+  const y = height - margin - fontSize * 0.7;
 
-  const totalWidth =
-    paddingX * 2 + iconWidth * 2 + gap * 2 + textWidth;
+  ctx.globalAlpha = 0.85;
+  ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left';
 
-  const scale = Math.min(1, (width * 0.90) / totalWidth);
-  fontSize *= scale;
-
-  setFonts();
-
-  ctx.font = iconFont.replace(
-    /\d+px/,
-    `${Math.round(fontSize * 0.95)}px`
-  );
-
-  const finalIconWidth = ctx.measureText(brush).width;
-
-  setFonts();
-  const finalTextWidth = ctx.measureText(watermarkName).width;
-
-  const badgeWidth =
-    paddingX * 2 + finalIconWidth * 2 + gap * 2 + finalTextWidth;
-
-  const badgeHeight = fontSize + paddingY * 2;
-
-  // Bottom-right placement
-  const x = width - badgeWidth - margin;
-  const y = height - badgeHeight - margin;
-  const radius = badgeHeight / 2;
-
-  // Premium navy background
-  ctx.beginPath();
-  ctx.roundRect(x, y, badgeWidth, badgeHeight, radius);
-
-  const gradient = ctx.createLinearGradient(x, y, x + badgeWidth, y);
-  gradient.addColorStop(0, 'rgba(15, 35, 61, 0.88)');
-  gradient.addColorStop(0.5, 'rgba(20, 45, 76, 0.94)');
-  gradient.addColorStop(1, 'rgba(15, 35, 61, 0.88)');
-
-  ctx.fillStyle = gradient;
-  ctx.shadowColor = 'rgba(0, 0, 0, 0.30)';
-  ctx.shadowBlur = fontSize * 0.4;
+  // Soft shadow only — no background or rectangle
+  ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+  ctx.shadowBlur = fontSize * 0.25;
+  ctx.shadowOffsetX = 1;
   ctx.shadowOffsetY = 2;
-  ctx.fill();
 
-  // Orange and gold border
-  ctx.shadowColor = 'transparent';
-  ctx.shadowBlur = 0;
-  ctx.lineWidth = Math.max(1, fontSize * 0.045);
-  ctx.strokeStyle = '#f4a340';
-  ctx.stroke();
+  // First paintbrush
+  ctx.font = `${fontSize}px "Segoe UI Emoji", sans-serif`;
+  ctx.fillText(brush, x, y);
 
-  const centerY = y + badgeHeight / 2;
+  // Store name
+  const nameX = x + sizes.iconWidth + gap;
 
-  // Paintbrush before the store name
-  ctx.font = iconFont.replace(
-    /\d+px/,
-    `${Math.round(fontSize * 0.95)}px`
-  );
-  ctx.textAlign = 'left';
-  ctx.textBaseline = 'middle';
-  ctx.fillText(brush, x + paddingX, centerY);
+  ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", serif`;
+  ctx.fillStyle = '#ffffff';
+  ctx.fillText(watermarkName, nameX, y);
 
-  // Decorative store name
-  const textX = x + paddingX + finalIconWidth + gap;
-
-  setFonts();
-  ctx.textAlign = 'left';
-  ctx.textBaseline = 'middle';
-  ctx.fillStyle = '#fff1d2';
-  ctx.shadowColor = 'rgba(244, 125, 32, 0.45)';
-  ctx.shadowBlur = fontSize * 0.18;
-
-  ctx.direction = /[\u0590-\u08FF]/.test(watermarkName)
-    ? 'rtl'
-    : 'ltr';
-
-  ctx.fillText(
-    watermarkName,
-    textX,
-    centerY,
-    finalTextWidth
-  );
-
-  // Paintbrush after the store name
-  ctx.shadowBlur = 0;
-  ctx.font = iconFont.replace(
-    /\d+px/,
-    `${Math.round(fontSize * 0.95)}px`
-  );
-
+  // Last paintbrush
+  ctx.font = `${fontSize}px "Segoe UI Emoji", sans-serif`;
   ctx.fillText(
     brush,
-    textX + finalTextWidth + gap,
-    centerY
+    nameX + sizes.nameWidth + gap,
+    y
   );
 
   ctx.restore();
