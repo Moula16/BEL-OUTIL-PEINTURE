@@ -408,7 +408,7 @@
       "image": "/assets/products/GRATOIRE INOX POINTE N25.webp",
       "imageIsTemporary": false,
       "publishState": "published",
-      "originalImage": "local-private/originals/products/GRATOIRE INOX POINTE N25.jpeg",
+      "originalImage": "local-private/originals/products/GRATOIRE INOX POINTE N25 (2).jpeg",
       "familyId": "fam-003",
       "variantLabel": "N25"
     },
@@ -432,7 +432,7 @@
       "image": "/assets/products/GRATOIRE INOX POINTE N40.webp",
       "imageIsTemporary": false,
       "publishState": "published",
-      "originalImage": "local-private/originals/products/GRATOIRE INOX POINTE N40.jpeg",
+      "originalImage": "local-private/originals/products/GRATOIRE INOX POINTE N40 (2).jpeg",
       "familyId": "fam-003",
       "variantLabel": "N40"
     },
@@ -1282,7 +1282,7 @@
       "sourceRows": [
         58
       ],
-      "name": "MONT 50 CM DOREE",
+      "name": "MONT 50 CM -DOREE",
       "priceDzd": 700,
       "priceNeedsReview": false,
       "priceReviewNote": null,
@@ -1374,9 +1374,9 @@
       "id": "product-060",
       "code": "ACC-006",
       "familyId": "fam-014",
-      "variantLabel": "MONT 80 CM SILVER",
+      "variantLabel": "MONT 80 CM -SILVER",
       "sourceRows": [],
-      "name": "MONT 80CM SILVER",
+      "name": "MONT 80CM -SILVER",
       "priceDzd": 900,
       "priceNeedsReview": false,
       "priceReviewNote": null,
@@ -1440,9 +1440,9 @@
       "id": "product-063",
       "code": "ACC-009",
       "familyId": "fam-014",
-      "variantLabel": "MONT 50 CM BLACK",
+      "variantLabel": "MONT 50 CM -BLACK",
       "sourceRows": [],
-      "name": "MONT 50 CM BLACK",
+      "name": "MONT 50 CM -BLACK",
       "priceDzd": 700,
       "priceNeedsReview": false,
       "priceReviewNote": null,
@@ -1462,9 +1462,9 @@
       "id": "product-064",
       "code": "ACC-010",
       "familyId": "fam-014",
-      "variantLabel": "MONT 50 CM SILVER",
+      "variantLabel": "MONT 50 CM -SILVER",
       "sourceRows": [],
-      "name": "MONT 50 CM SILVER",
+      "name": "MONT 50 CM -SILVER",
       "priceDzd": 700,
       "priceNeedsReview": false,
       "priceReviewNote": null,
@@ -1639,5 +1639,5 @@
       "sortOrder": 14
     }
   ],
-  "catalogVersion": "2026-12-05T12:46:34.957Z"
+  "catalogVersion": "2026-12-05T15:03:10.884Z"
 }
