@@ -540,7 +540,7 @@ if (watermarkName) {
   ctx.direction = /[\u0590-\u08FF]/.test(watermarkName) ? 'rtl' : 'ltr';
 
   // Soft shadow only; no background
-  ctx.shadowColor = 'rgba(163, 3, 3, 0.65)';
+  ctx.shadowColor = 'rgba(0, 0, 0, 0.65)';
   ctx.shadowBlur = fontSize * 0.3;
   ctx.shadowOffsetX = 1;
   ctx.shadowOffsetY = 2;
@@ -553,7 +553,7 @@ if (watermarkName) {
   const nameX = x + sizes.iconWidth + gap;
 
   ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", Tahoma, serif`;
-  ctx.fillStyle = '#0000';
+  ctx.fillStyle = '#ffffff';
   ctx.fillText(watermarkName, nameX, y);
 
   // Second brush
