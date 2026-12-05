@@ -553,7 +553,7 @@ if (watermarkName) {
   const nameX = x + sizes.iconWidth + gap;
 
   ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", Tahoma, serif`;
-  ctx.fillStyle = '#ffffff';
+  ctx.fillStyle = '#0000';
   ctx.fillText(watermarkName, nameX, y);
 
   // Second brush
