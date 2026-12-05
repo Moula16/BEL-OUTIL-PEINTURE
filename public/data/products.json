@@ -1298,7 +1298,7 @@
       "publishState": "published",
       "originalImage": "local-private/originals/products/MONT 50 CM DOREE.jpg",
       "familyId": "fam-014",
-      "variantLabel": "50 CM"
+      "variantLabel": "MONT 50 CM -DOREE"
     },
     {
       "id": "product-057",
@@ -1639,5 +1639,5 @@
       "sortOrder": 14
     }
   ],
-  "catalogVersion": "2026-12-05T15:03:10.884Z"
+  "catalogVersion": "2026-12-05T15:09:46.853Z"
 }
