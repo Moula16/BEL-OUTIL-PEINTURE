@@ -497,90 +497,133 @@ async function downloadWatermarkedImage(){
     canvas.width=width;canvas.height=height;
     const ctx=canvas.getContext('2d');
     if(!ctx)throw new Error('Canvas is not available');
-    ctx.drawImage(image, 0, 0, width, height);
+    // Elegant text-only paint watermark
+const watermarkName = String(
+  site.storeName || SITE_CONFIG.storeName || ''
+).trim();
 
-// Load store watermark logo
-const watermarkLogo = new Image();
-watermarkLogo.decoding = 'async';
-watermarkLogo.src = '/assets/watermark-logo.webp';
+if (watermarkName) {
+  ctx.save();
 
-await new Promise((resolve, reject) => {
-  if (watermarkLogo.complete && watermarkLogo.naturalWidth) {
-    resolve();
-  } else {
-    watermarkLogo.onload = resolve;
-    watermarkLogo.onerror = () =>
-      reject(new Error('Watermark logo could not be loaded'));
-  }
-});
+  let fontSize = Math.max(16, Math.min(42, width * 0.034));
+  const brush = '🖌️';
 
-// Logo dimensions and position
-const logoWidth = Math.min(width * 0.36, height * 0.72, 760);
-const logoHeight =
-  logoWidth * (watermarkLogo.naturalHeight / watermarkLogo.naturalWidth);
+  const margin = width * 0.025;
+  const paddingX = fontSize * 0.75;
+  const paddingY = fontSize * 0.55;
+  const gap = fontSize * 0.38;
 
-const margin = Math.max(10, Math.round(Math.min(width, height) * 0.025));
-const logoX = Math.max(0, width - logoWidth - margin);
-const logoY = Math.max(0, height - logoHeight - margin);
+  // Decorative typography
+  const setFonts = () => {
+    ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", serif`;
+  };
 
-ctx.save();
+  setFonts();
 
-ctx.globalAlpha = 0.88;
-ctx.drawImage(watermarkLogo, logoX, logoY, logoWidth, logoHeight);
-ctx.globalAlpha = 1;
+  const iconFont = ` ${Math.round(fontSize * 0.95)}px "Segoe UI Emoji", "Apple Color Emoji", sans-serif`;
+  ctx.font = iconFont;
+  const iconWidth = ctx.measureText(brush).width;
 
-// Cover the old fixed logo text
-const badgeX = logoX + logoWidth * 0.18;
-const badgeY = logoY + logoHeight * 0.30;
-const badgeWidth = logoWidth * 0.77;
-const badgeHeight = logoHeight * 0.50;
-const radius = Math.min(badgeHeight * 0.18, 18);
+  setFonts();
+  const textWidth = ctx.measureText(watermarkName).width;
 
-ctx.beginPath();
-ctx.roundRect(badgeX, badgeY, badgeWidth, badgeHeight, radius);
+  const totalWidth =
+    paddingX * 2 + iconWidth * 2 + gap * 2 + textWidth;
 
-const gradient = ctx.createLinearGradient(
-  badgeX, badgeY, badgeX + badgeWidth, badgeY + badgeHeight
-);
+  const scale = Math.min(1, (width * 0.90) / totalWidth);
+  fontSize *= scale;
 
-gradient.addColorStop(0, 'rgba(15, 39, 69, 0.97)');
-gradient.addColorStop(1, 'rgba(20, 45, 76, 0.97)');
+  setFonts();
 
-ctx.fillStyle = gradient;
-ctx.fill();
+  ctx.font = iconFont.replace(
+    /\d+px/,
+    `${Math.round(fontSize * 0.95)}px`
+  );
 
-ctx.lineWidth = Math.max(1, logoWidth * 0.003);
-ctx.strokeStyle = '#f47d20';
-ctx.stroke();
+  const finalIconWidth = ctx.measureText(brush).width;
 
-// Dynamic store name
-const textPadding = badgeWidth * 0.07;
-const maxTextWidth = badgeWidth - textPadding * 2;
+  setFonts();
+  const finalTextWidth = ctx.measureText(watermarkName).width;
 
-let fontSize = badgeHeight * 0.29;
+  const badgeWidth =
+    paddingX * 2 + finalIconWidth * 2 + gap * 2 + finalTextWidth;
 
-ctx.font = `800 ${fontSize}px Arial, Tahoma, sans-serif`;
+  const badgeHeight = fontSize + paddingY * 2;
 
-const measuredWidth = ctx.measureText(storeName).width;
+  // Bottom-right placement
+  const x = width - badgeWidth - margin;
+  const y = height - badgeHeight - margin;
+  const radius = badgeHeight / 2;
 
-if (measuredWidth > maxTextWidth) {
-  fontSize *= maxTextWidth / measuredWidth;
-  ctx.font = `800 ${fontSize}px Arial, Tahoma, sans-serif`;
+  // Premium navy background
+  ctx.beginPath();
+  ctx.roundRect(x, y, badgeWidth, badgeHeight, radius);
+
+  const gradient = ctx.createLinearGradient(x, y, x + badgeWidth, y);
+  gradient.addColorStop(0, 'rgba(15, 35, 61, 0.88)');
+  gradient.addColorStop(0.5, 'rgba(20, 45, 76, 0.94)');
+  gradient.addColorStop(1, 'rgba(15, 35, 61, 0.88)');
+
+  ctx.fillStyle = gradient;
+  ctx.shadowColor = 'rgba(0, 0, 0, 0.30)';
+  ctx.shadowBlur = fontSize * 0.4;
+  ctx.shadowOffsetY = 2;
+  ctx.fill();
+
+  // Orange and gold border
+  ctx.shadowColor = 'transparent';
+  ctx.shadowBlur = 0;
+  ctx.lineWidth = Math.max(1, fontSize * 0.045);
+  ctx.strokeStyle = '#f4a340';
+  ctx.stroke();
+
+  const centerY = y + badgeHeight / 2;
+
+  // Paintbrush before the store name
+  ctx.font = iconFont.replace(
+    /\d+px/,
+    `${Math.round(fontSize * 0.95)}px`
+  );
+  ctx.textAlign = 'left';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(brush, x + paddingX, centerY);
+
+  // Decorative store name
+  const textX = x + paddingX + finalIconWidth + gap;
+
+  setFonts();
+  ctx.textAlign = 'left';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#fff1d2';
+  ctx.shadowColor = 'rgba(244, 125, 32, 0.45)';
+  ctx.shadowBlur = fontSize * 0.18;
+
+  ctx.direction = /[\u0590-\u08FF]/.test(watermarkName)
+    ? 'rtl'
+    : 'ltr';
+
+  ctx.fillText(
+    watermarkName,
+    textX,
+    centerY,
+    finalTextWidth
+  );
+
+  // Paintbrush after the store name
+  ctx.shadowBlur = 0;
+  ctx.font = iconFont.replace(
+    /\d+px/,
+    `${Math.round(fontSize * 0.95)}px`
+  );
+
+  ctx.fillText(
+    brush,
+    textX + finalTextWidth + gap,
+    centerY
+  );
+
+  ctx.restore();
 }
-
-ctx.fillStyle = '#ffffff';
-ctx.textAlign = 'center';
-ctx.textBaseline = 'middle';
-ctx.direction = /[\u0590-\u08FF]/.test(storeName) ? 'rtl' : 'ltr';
-
-ctx.fillText(
-  storeName,
-  badgeX + badgeWidth / 2,
-  badgeY + badgeHeight / 2,
-  maxTextWidth
-);
-
-ctx.restore();
 
     const pathname=new URL(image.currentSrc||image.src,location.href).pathname.toLowerCase();
     const preferredType=pathname.endsWith('.png')||pathname.endsWith('.svg')?'image/png':pathname.endsWith('.webp')?'image/webp':'image/jpeg';
