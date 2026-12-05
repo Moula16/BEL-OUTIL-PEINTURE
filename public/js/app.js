@@ -497,28 +497,71 @@ async function downloadWatermarkedImage(){
     canvas.width=width;canvas.height=height;
     const ctx=canvas.getContext('2d');
     if(!ctx)throw new Error('Canvas is not available');
-    ctx.drawImage(image,0,0,width,height);
+    // Draw the original product image first
+ctx.drawImage(image, 0, 0, width, height);
 
-    let fontSize=Math.max(12,Math.min(42,Math.round(width*.035)));
-    const maxTextWidth=width*.86;
-    ctx.font=`700 ${fontSize}px Arial, Tahoma, sans-serif`;
-    let textWidth=ctx.measureText(storeName).width;
-    if(textWidth>maxTextWidth){
-      fontSize=Math.max(10,fontSize*maxTextWidth/textWidth);
-      ctx.font=`700 ${fontSize}px Arial, Tahoma, sans-serif`;
-      textWidth=ctx.measureText(storeName).width;
-    }
-    const padX=Math.max(8,Math.round(width*.018));
-    const padY=Math.max(5,Math.round(fontSize*.34));
-    const margin=Math.max(10,Math.round(width*.025));
-    const boxWidth=textWidth+padX*2,boxHeight=fontSize+padY*2;
-    const boxX=Math.max(0,width-margin-boxWidth),boxY=Math.max(0,height-margin-boxHeight);
-    ctx.fillStyle='rgba(13,30,49,.72)';
-    ctx.fillRect(boxX,boxY,boxWidth,boxHeight);
-    ctx.font=`700 ${fontSize}px Arial, Tahoma, sans-serif`;
-    ctx.fillStyle='#fff';
-    ctx.textAlign='left';ctx.textBaseline='middle';
-    ctx.fillText(storeName,boxX+padX,boxY+boxHeight/2,textWidth);
+// Transparent text-only watermark
+const watermarkName = storeName;
+
+if (watermarkName) {
+  ctx.save();
+
+  let fontSize = Math.max(14, Math.min(38, width * 0.035));
+  const brush = '🖌️';
+
+  const measure = () => {
+    ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", Tahoma, serif`;
+    const nameWidth = ctx.measureText(watermarkName).width;
+
+    ctx.font = `${fontSize}px "Segoe UI Emoji", "Apple Color Emoji", sans-serif`;
+    const iconWidth = ctx.measureText(brush).width;
+
+    return { nameWidth, iconWidth };
+  };
+
+  let sizes = measure();
+  const gap = fontSize * 0.3;
+  const maxWidth = width * 0.88;
+  let totalWidth = sizes.nameWidth + sizes.iconWidth * 2 + gap * 2;
+
+  if (totalWidth > maxWidth) {
+    fontSize *= maxWidth / totalWidth;
+    sizes = measure();
+    totalWidth = sizes.nameWidth + sizes.iconWidth * 2 + gap * 2;
+  }
+
+  const margin = Math.max(10, width * 0.025);
+  const x = Math.max(4, width - totalWidth - margin);
+  const y = height - margin - fontSize / 2;
+
+  ctx.globalAlpha = 0.88;
+  ctx.textAlign = 'left';
+  ctx.textBaseline = 'middle';
+  ctx.direction = /[\u0590-\u08FF]/.test(watermarkName) ? 'rtl' : 'ltr';
+
+  // Soft shadow only; no background
+  ctx.shadowColor = 'rgba(0, 0, 0, 0.65)';
+  ctx.shadowBlur = fontSize * 0.3;
+  ctx.shadowOffsetX = 1;
+  ctx.shadowOffsetY = 2;
+
+  // First brush
+  ctx.font = `${fontSize}px "Segoe UI Emoji", "Apple Color Emoji", sans-serif`;
+  ctx.fillText(brush, x, y);
+
+  // Store name
+  const nameX = x + sizes.iconWidth + gap;
+
+  ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", Tahoma, serif`;
+  ctx.fillStyle = '#ffffff';
+  ctx.fillText(watermarkName, nameX, y);
+
+  // Second brush
+  ctx.font = `${fontSize}px "Segoe UI Emoji", "Apple Color Emoji", sans-serif`;
+  ctx.fillText(brush, nameX + sizes.nameWidth + gap, y);
+
+  ctx.restore();
+}
 
     const pathname=new URL(image.currentSrc||image.src,location.href).pathname.toLowerCase();
     const preferredType=pathname.endsWith('.png')||pathname.endsWith('.svg')?'image/png':pathname.endsWith('.webp')?'image/webp':'image/jpeg';
