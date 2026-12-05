@@ -1,4 +1,3 @@
-
 import {
   cp,
   mkdir,
@@ -9,6 +8,7 @@ import {
 } from 'node:fs/promises';
 
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { readSite, applySite } from './site.mjs';
 import { fileURLToPath } from 'node:url';
@@ -125,15 +125,77 @@ const publicData = {
 
 delete publicData.meta;
 
+// Fingerprint each local product/family image by content.
+// The original public/ catalogue remains unchanged. Only dist receives
+// content-hashed filenames, so replacing an image under the same source name
+// creates a new public URL and bypasses the browser's immutable-image cache.
+async function fingerprintImage(entry) {
+  if (typeof entry.image !== 'string' || !entry.image.trim()) {
+    return;
+  }
+
+  const originalPath = entry.image.split(/[?#]/, 1)[0];
+
+  // Leave external images alone. The catalogue normally uses local product images.
+  if (/^(?:[a-z]+:)?\/\//i.test(originalPath)) {
+    return;
+  }
+
+  const decodedPath = decodeURI(originalPath).replace(/^\/+/, '');
+
+  // Only fingerprint the local product-image directory.
+  if (!decodedPath.startsWith('assets/products/')) {
+    return;
+  }
+
+  const sourceFile = path.resolve(out, ...decodedPath.split('/'));
+  const productImagesRoot = `${path.resolve(out, 'assets/products')}${path.sep}`;
+
+  if (!sourceFile.startsWith(productImagesRoot)) {
+    throw new Error(`Unsafe product image path: ${entry.image}`);
+  }
+
+  // Fail the build rather than silently publishing a broken/stale image link.
+  const imageBytes = await readFile(sourceFile);
+  const fingerprint = createHash('sha256')
+    .update(imageBytes)
+    .digest('hex')
+    .slice(0, 12);
+
+  const parsed = path.posix.parse(decodedPath);
+  const fingerprintedPath = path.posix.join(
+    parsed.dir,
+    `${parsed.name}.${fingerprint}${parsed.ext}`
+  );
+
+  const fingerprintedFile = path.join(
+    out,
+    ...fingerprintedPath.split('/')
+  );
+
+  await writeFile(fingerprintedFile, imageBytes);
+
+  entry.image = `${originalPath.startsWith('/') ? '/' : ''}${fingerprintedPath}`;
+}
+
+for (const product of publicData.products) {
+  await fingerprintImage(product);
+}
+
+for (const family of publicData.families) {
+  await fingerprintImage(family);
+}
+
 await writeFile(
   path.join(out, 'data/products.json'),
   JSON.stringify(publicData)
 );
 
 // Keep only product images referenced by the public catalogue.
+// At this point the references contain the new content-hashed filenames.
 const keep = new Set(
-  [...publicProducts, ...publicData.families]
-    .map(p => decodeURI(p.image || '').replace(/^\//, ''))
+  [...publicData.products, ...publicData.families]
+    .map(p => decodeURI(String(p.image || '').split(/[?#]/, 1)[0]).replace(/^\/+/, ''))
 );
 
 const productsImageDir = path.join(
@@ -150,7 +212,9 @@ for (const file of await readdir(productsImageDir)) {
   }
 }
 
-// Cloudflare Pages headers.
+// Cloudflare Workers Static Assets and Cloudflare Pages headers.
+// Product image filenames are content-hashed, so immutable caching is safe.
+// Product JSON must revalidate immediately to pick up the latest catalogue.
 const headers = `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
@@ -158,7 +222,7 @@ const headers = `/*
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 /data/*
-  Cache-Control: public, max-age=300
+  Cache-Control: public, max-age=0, must-revalidate
 `;
 
 await writeFile(
