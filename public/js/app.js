@@ -10,7 +10,7 @@ const I18N = {
     freeDelivery:'Livraison gratuite dans toutes les wilayas d’Algérie',home:'Accueil',allProducts:'Tous les produits',categories:'Catégories',contact:'Contact',cart:'Panier',menu:'Menu',toggleTheme:'Mode sombre',
     heroEyebrow:'L’univers professionnel de la peinture',heroText:'Découvrez notre large gamme d’outils et d’équipements de peinture, où nous vous proposons une qualité supérieure, des prix compétitifs et un service à la hauteur de vos attentes.',heroQuality:'Qualité & choix',heroPrice:'Prix compétitifs',heroService:'Service de confiance',discoverProducts:'Découvrir les produits',contactUs:'Nous contacter',heroVisualLabel:'Outils & équipements de peinture',wilayasShort:'wilayas',deliveryShort:'Livraison offerte',
     browseBy:'Parcourir',shopCategories:'Nos catégories',seeAll:'Voir tout',ourSelection:'Notre sélection',searchPlaceholder:'Rechercher par nom ou code produit…',filterCategory:'Catégorie',allCategories:'Toutes les catégories',sortBy:'Trier par',defaultOrder:'Ordre de la boutique',priceAsc:'Prix croissant',priceDesc:'Prix décroissant',
-    noResults:'Aucun produit trouvé',soonTitle:'Notre catalogue arrive bientôt',variants:'références',fromPrice:'À partir de',chooseHelp:'Choisissez une ou plusieurs références et indiquez la quantité souhaitée pour chacune.',filterVariants:'Filtrer les références (ex. N25)',referenceCol:'Référence',availabilityCol:'Disponibilité',quantityCol:'Quantité',lineTotalCol:'Total',inCart:'Dans le panier',addSelection:'Ajouter la sélection au panier',selectAtLeastOne:'Indiquez une quantité pour au moins une référence.',fixQuantities:'Corrigez les quantités signalées avant d’ajouter.',addedToCart:'Ajouté au panier',choose:'Choisir',totalLabel:'Total',soonText:'Nous mettons à jour nos produits. Contactez-nous directement pour connaître nos articles et nos prix.',changeSearch:'Essayez un autre nom ou une autre catégorie.',unitPrice:'Prix unitaire',minimum:'Minimum',units:'unités',inStock:'Disponible',limitedStock:'Quantité limitée',outOfStock:'Indisponible',unlimitedStock:'Quantité illimitée',addToCart:'Ajouter au panier',addUnavailable:'En attente du stock',productCode:'Code produit',zoomImage:'Cliquer pour agrandir',downloadImage:'Télécharger l’image',downloadError:'Impossible de préparer l’image avec le filigrane.',similarProducts:'Produits de la même catégorie',shareWhatsApp:'Partager sur WhatsApp',
+    noResults:'Aucun produit trouvé',soonTitle:'Notre catalogue arrive bientôt',variants:'références',fromPrice:'À partir de',chooseHelp:'Choisissez une ou plusieurs références et indiquez la quantité souhaitée pour chacune.',filterVariants:'Filtrer les références (ex. N25)',referenceCol:'Référence',availabilityCol:'Disponibilité',quantityCol:'Quantité',lineTotalCol:'Total',inCart:'Dans le panier',addSelection:'Ajouter la sélection au panier',selectAtLeastOne:'Indiquez une quantité pour au moins une référence.',fixQuantities:'Corrigez les quantités signalées avant d’ajouter.',addedToCart:'Ajouté au panier',choose:'Choisir',totalLabel:'Total',soonText:'Nous mettons à jour nos produits. Contactez-nous directement pour connaître nos articles et nos prix.',changeSearch:'Essayez un autre nom ou une autre catégorie.',unitPrice:'Prix unitaire',minimum:'Minimum',units:'unités',inStock:'Disponible',limitedStock:'Quantité limitée',outOfStock:'Indisponible',unlimitedStock:'Quantité illimitée',addToCart:'Ajouter au panier',addUnavailable:'En attente du stock',productCode:'Code produit',zoomImage:'Cliquer pour agrandir',similarProducts:'Produits de la même catégorie',shareWhatsApp:'Partager sur WhatsApp',
     needHelp:'Besoin d’aide ?',contactTitle:'Parlons de votre prochain projet.',contactText:'Notre équipe est à votre disposition pour vous orienter et répondre à vos questions.',email:'E-mail',callUs:'Appelez-nous',footerBlurb:'Votre partenaire pour les outils et équipements de peinture.',quickLinks:'Liens rapides',payment:'Paiement',socialTitle:'Suivez-nous',cashOnDelivery:'Paiement à la livraison',rights:'Tous droits réservés.',
     emptyCartTitle:'Votre panier est vide',emptyCartBody:'Parcourez le catalogue et ajoutez les articles dont vous avez besoin.',continueShopping:'Continuer les achats',cartTitle:'Votre panier',clearCart:'Vider le panier',subtotal:'Sous-total',delivery:'Livraison',free:'Gratuite',total:'Total à payer',checkout:'Passer à la commande',cartCountLabel:'produits différents',
     checkoutTitle:'Finaliser votre commande',customerName:'Nom et prénom',phone:'Numéro de téléphone',emailOptional:'E-mail (facultatif)',wilaya:'Wilaya',selectWilaya:'Choisir une wilaya',commune:'Commune',selectCommune:'Choisir une commune',address:'Adresse détaillée',notes:'Notes complémentaires (facultatif)',orderSummary:'Récapitulatif de la commande',sendWhatsApp:'Préparer sur WhatsApp',prepareEmail:'Préparer par e-mail',loadingCommunes:'Chargement des communes…',communeLoadError:'Impossible de charger la liste des communes. Rechargez la page.',chooseWilayaFirst:'Choisissez d’abord une wilaya.',selectCommunePrompt:'Sélectionnez une commune',
@@ -21,7 +21,7 @@ const I18N = {
     freeDelivery:'توصيل مجاني إلى جميع ولايات الجزائر',home:'الرئيسية',allProducts:'جميع المنتجات',categories:'التصنيفات',contact:'اتصل بنا',cart:'السلة',menu:'القائمة',toggleTheme:'الوضع الداكن',
     heroEyebrow:'عالم أدوات الطلاء والدهان الاحترافية',heroText:'اكتشفوا مجموعتنا الواسعة من أدوات ومعدات الطلاء والدهان، حيث نجمع لكم بين الجودة العالية، والأسعار التنافسية، والخدمة التي تستحقونها.',heroQuality:'الجودة والتنوع',heroPrice:'أسعار تنافسية',heroService:'خدمة موثوقة',discoverProducts:'اكتشفوا المنتجات',contactUs:'تواصلوا معنا',heroVisualLabel:'أدوات ومعدات الطلاء',wilayasShort:'ولاية',deliveryShort:'التوصيل مجاني',
     browseBy:'تصفّح حسب',shopCategories:'تصنيفات المتجر',seeAll:'عرض الكل',ourSelection:'تشكيلة المتجر',searchPlaceholder:'ابحث باسم المنتج أو رمزه…',filterCategory:'التصنيف',allCategories:'جميع التصنيفات',sortBy:'ترتيب حسب',defaultOrder:'ترتيب المتجر',priceAsc:'السعر من الأقل للأعلى',priceDesc:'السعر من الأعلى للأقل',
-    noResults:'لم يتم العثور على منتجات',soonTitle:'كتالوج المنتجات قريباً',variants:'خيارات',fromPrice:'ابتداءً من',chooseHelp:'اختاروا مقاساً أو أكثر وحدّدوا الكمية المطلوبة لكل واحد.',filterVariants:'ابحثوا في الخيارات (مثال: N25)',referenceCol:'الصنف',availabilityCol:'التوفر',quantityCol:'الكمية',lineTotalCol:'المجموع',inCart:'في السلة',addSelection:'أضف الاختيار إلى السلة',selectAtLeastOne:'حدّدوا كمية لخيار واحد على الأقل.',fixQuantities:'صحّحوا الكميات المشار إليها قبل الإضافة.',addedToCart:'تمت الإضافة إلى السلة',choose:'اختيار',totalLabel:'المجموع',soonText:'نقوم حالياً بتحديث منتجاتنا. تواصلوا معنا مباشرة لمعرفة المنتجات والأسعار.',changeSearch:'جرّب اسماً آخر أو تصنيفاً مختلفاً.',unitPrice:'سعر الوحدة',minimum:'الحد الأدنى',units:'وحدات',inStock:'متوفر',limitedStock:'كمية محدودة',outOfStock:'غير متوفر',unlimitedStock:'كمية غير محدودة',addToCart:'أضف إلى السلة',addUnavailable:'بانتظار بيانات المخزون',productCode:'رمز المنتج',zoomImage:'اضغط لتكبير الصورة',downloadImage:'تحميل الصورة',downloadError:'تعذر تجهيز الصورة بالعلامة المائية. حاول مرة أخرى.',similarProducts:'منتجات من التصنيف نفسه',shareWhatsApp:'مشاركة عبر واتساب',
+    noResults:'لم يتم العثور على منتجات',soonTitle:'كتالوج المنتجات قريباً',variants:'خيارات',fromPrice:'ابتداءً من',chooseHelp:'اختاروا مقاساً أو أكثر وحدّدوا الكمية المطلوبة لكل واحد.',filterVariants:'ابحثوا في الخيارات (مثال: N25)',referenceCol:'الصنف',availabilityCol:'التوفر',quantityCol:'الكمية',lineTotalCol:'المجموع',inCart:'في السلة',addSelection:'أضف الاختيار إلى السلة',selectAtLeastOne:'حدّدوا كمية لخيار واحد على الأقل.',fixQuantities:'صحّحوا الكميات المشار إليها قبل الإضافة.',addedToCart:'تمت الإضافة إلى السلة',choose:'اختيار',totalLabel:'المجموع',soonText:'نقوم حالياً بتحديث منتجاتنا. تواصلوا معنا مباشرة لمعرفة المنتجات والأسعار.',changeSearch:'جرّب اسماً آخر أو تصنيفاً مختلفاً.',unitPrice:'سعر الوحدة',minimum:'الحد الأدنى',units:'وحدات',inStock:'متوفر',limitedStock:'كمية محدودة',outOfStock:'غير متوفر',unlimitedStock:'كمية غير محدودة',addToCart:'أضف إلى السلة',addUnavailable:'بانتظار بيانات المخزون',productCode:'رمز المنتج',zoomImage:'اضغط لتكبير الصورة',similarProducts:'منتجات من التصنيف نفسه',shareWhatsApp:'مشاركة عبر واتساب',
     needHelp:'هل تحتاج إلى مساعدة؟',contactTitle:'لنتحدث عن مشروعك القادم.',contactText:'فريقنا مستعد لتوجيهك والإجابة عن استفساراتك.',email:'البريد الإلكتروني',callUs:'اتصل بنا',footerBlurb:'شريككم في أدوات ومعدات الطلاء والدهان.',quickLinks:'روابط سريعة',payment:'الدفع',socialTitle:'تابعونا',cashOnDelivery:'الدفع عند الاستلام',rights:'جميع الحقوق محفوظة.',
     emptyCartTitle:'سلة التسوق فارغة',emptyCartBody:'تصفح الكتالوج وأضف المنتجات التي تحتاجها.',continueShopping:'متابعة التسوق',cartTitle:'سلة التسوق',clearCart:'إفراغ السلة',subtotal:'المجموع الفرعي',delivery:'التوصيل',free:'مجاني',total:'الإجمالي للدفع',checkout:'إتمام الطلب',cartCountLabel:'منتجات مختلفة',
     checkoutTitle:'إتمام الطلب',customerName:'الاسم واللقب',phone:'رقم الهاتف',emailOptional:'البريد الإلكتروني (اختياري)',wilaya:'الولاية',selectWilaya:'اختر الولاية',commune:'البلدية',selectCommune:'اختر البلدية',address:'العنوان بالتفصيل',notes:'ملاحظات إضافية (اختياري)',orderSummary:'ملخص الطلب',sendWhatsApp:'تجهيز الطلب عبر واتساب',prepareEmail:'تجهيز الطلب عبر البريد',loadingCommunes:'جارٍ تحميل البلديات…',communeLoadError:'تعذر تحميل قائمة البلديات. أعد تحميل الصفحة.',chooseWilayaFirst:'اختر الولاية أولاً.',selectCommunePrompt:'اختر البلدية',
@@ -484,112 +484,10 @@ function submitOrder(method){
   }
 }
 
-async function downloadWatermarkedImage(){
-  const image=$('#zoomImage');
-  const button=$('#downloadZoomImage');
-  if(!image||!image.complete||!image.naturalWidth||!image.naturalHeight){toast(t('downloadError'));return;}
-  const storeName=String(site.storeName||SITE_CONFIG.storeName||'').trim();
-  if(!storeName){toast(t('downloadError'));return;}
-  if(button)button.disabled=true;
-  try{
-    const width=image.naturalWidth,height=image.naturalHeight;
-    const canvas=document.createElement('canvas');
-    canvas.width=width;canvas.height=height;
-    const ctx=canvas.getContext('2d');
-    if(!ctx)throw new Error('Canvas is not available');
-    // Elegant transparent text watermark — no background
-    // رسم صورة المنتج الأصلية على Canvas
-ctx.drawImage(image, 0, 0, width, height);
-const watermarkName = String(
-  site.storeName || SITE_CONFIG.storeName || ''
-).trim();
-
-if (watermarkName) {
-  ctx.save();
-
-  let fontSize = Math.max(14, Math.min(38, width * 0.035));
-  const brush = '🖌️';
-  const gap = fontSize * 0.35;
-  const margin = width * 0.025;
-
-  const measure = () => {
-    ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", serif`;
-    const nameWidth = ctx.measureText(watermarkName).width;
-
-    ctx.font = `${fontSize}px "Segoe UI Emoji", sans-serif`;
-    const iconWidth = ctx.measureText(brush).width;
-
-    return { nameWidth, iconWidth, total: nameWidth + iconWidth * 2 + gap * 2 };
-  };
-
-  let sizes = measure();
-  const maxWidth = width * 0.88;
-
-  if (sizes.total > maxWidth) {
-    fontSize *= maxWidth / sizes.total;
-    sizes = measure();
-  }
-
-  const totalWidth = sizes.total;
-  const x = Math.max(margin, width - totalWidth - margin);
-  const y = height - margin - fontSize * 0.7;
-
-  ctx.globalAlpha = 0.85;
-  ctx.textBaseline = 'middle';
-  ctx.textAlign = 'left';
-
-  // Soft shadow only — no background or rectangle
-  ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
-  ctx.shadowBlur = fontSize * 0.25;
-  ctx.shadowOffsetX = 1;
-  ctx.shadowOffsetY = 2;
-
-  // First paintbrush
-  ctx.font = `${fontSize}px "Segoe UI Emoji", sans-serif`;
-  ctx.fillText(brush, x, y);
-
-  // Store name
-  const nameX = x + sizes.iconWidth + gap;
-
-  ctx.font = `italic bold ${fontSize}px Georgia, "Times New Roman", serif`;
-  ctx.fillStyle = '#ffffff';
-  ctx.fillText(watermarkName, nameX, y);
-
-  // Last paintbrush
-  ctx.font = `${fontSize}px "Segoe UI Emoji", sans-serif`;
-  ctx.fillText(
-    brush,
-    nameX + sizes.nameWidth + gap,
-    y
-  );
-
-  ctx.restore();
-}
-
-    const pathname=new URL(image.currentSrc||image.src,location.href).pathname.toLowerCase();
-    const preferredType=pathname.endsWith('.png')||pathname.endsWith('.svg')?'image/png':pathname.endsWith('.webp')?'image/webp':'image/jpeg';
-    const blob=await new Promise((resolve,reject)=>canvas.toBlob(result=>result?resolve(result):reject(new Error('Could not create image file')),preferredType,.93));
-    const extension=blob.type==='image/webp'?'webp':blob.type==='image/png'?'png':'jpg';
-    const blobUrl=URL.createObjectURL(blob);
-    const link=document.createElement('a');
-    link.href=blobUrl;
-    const safeStoreName=storeName.replace(/[\\/:*?"<>|\u0000-\u001F]+/g,'-').trim().replace(/\s+/g,'-').slice(0,80)||'store';
-    link.download=`${safeStoreName}-watermarked.${extension}`;
-    document.body.appendChild(link);link.click();link.remove();
-    setTimeout(()=>URL.revokeObjectURL(blobUrl),1500);
-  }catch(error){
-    console.error('Watermarked image download failed:',error);
-    toast(t('downloadError'));
-  }finally{
-    if(button)button.disabled=false;
-  }
-}
-
 function toggleDrawer(open){const drawer=$('#mobileDrawer'),backdrop=$('#mobileBackdrop');drawer.classList.toggle('open',open);backdrop.classList.toggle('open',open);drawer.setAttribute('aria-hidden',String(!open));}
 
 document.addEventListener('click',event=>{
   const target=event.target;
-  if(target.closest('#downloadZoomImage')){downloadWatermarkedImage();return;}
   const add=target.closest('[data-add]');if(add){addProduct(add.dataset.add);return;}
   if(target.closest('[data-add-selection]')){addSelection();return;}
   const vq=target.closest('[data-vq]');if(vq){stepRow(vq.closest('.variant-row'),vq.dataset.vq==='plus'?1:-1);return;}
