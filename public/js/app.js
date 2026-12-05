@@ -497,28 +497,92 @@ async function downloadWatermarkedImage(){
     canvas.width=width;canvas.height=height;
     const ctx=canvas.getContext('2d');
     if(!ctx)throw new Error('Canvas is not available');
-    ctx.drawImage(image,0,0,width,height);
+    
+ctx.drawImage(image, 0, 0, width, height);
 
-    let fontSize=Math.max(12,Math.min(42,Math.round(width*.035)));
-    const maxTextWidth=width*.86;
-    ctx.font=`700 ${fontSize}px Arial, Tahoma, sans-serif`;
-    let textWidth=ctx.measureText(storeName).width;
-    if(textWidth>maxTextWidth){
-      fontSize=Math.max(10,fontSize*maxTextWidth/textWidth);
-      ctx.font=`700 ${fontSize}px Arial, Tahoma, sans-serif`;
-      textWidth=ctx.measureText(storeName).width;
-    }
-    const padX=Math.max(8,Math.round(width*.018));
-    const padY=Math.max(5,Math.round(fontSize*.34));
-    const margin=Math.max(10,Math.round(width*.025));
-    const boxWidth=textWidth+padX*2,boxHeight=fontSize+padY*2;
-    const boxX=Math.max(0,width-margin-boxWidth),boxY=Math.max(0,height-margin-boxHeight);
-    ctx.fillStyle='rgba(13,30,49,.72)';
-    ctx.fillRect(boxX,boxY,boxWidth,boxHeight);
-    ctx.font=`700 ${fontSize}px Arial, Tahoma, sans-serif`;
-    ctx.fillStyle='#fff';
-    ctx.textAlign='left';ctx.textBaseline='middle';
-    ctx.fillText(storeName,boxX+padX,boxY+boxHeight/2,textWidth);
+// Elegant premium watermark
+let fontSize = Math.max(13, Math.min(40, Math.round(width * 0.032)));
+const maxTextWidth = width * 0.78;
+
+ctx.font = `700 ${fontSize}px Arial, Tahoma, sans-serif`;
+let textWidth = ctx.measureText(storeName).width;
+
+if (textWidth > maxTextWidth) {
+  fontSize *= maxTextWidth / textWidth;
+  ctx.font = `700 ${fontSize}px Arial, Tahoma, sans-serif`;
+  textWidth = ctx.measureText(storeName).width;
+}
+
+const padX = fontSize * 0.75;
+const padY = fontSize * 0.48;
+const accentSize = fontSize * 0.28;
+const gap = fontSize * 0.45;
+
+const badgeWidth = textWidth + padX * 2 + accentSize + gap;
+const badgeHeight = fontSize + padY * 2;
+const margin = Math.max(14, width * 0.025);
+
+const x = width - badgeWidth - margin;
+const y = height - badgeHeight - margin;
+const radius = badgeHeight / 2;
+
+ctx.save();
+
+// Rounded badge background
+ctx.beginPath();
+ctx.roundRect(x, y, badgeWidth, badgeHeight, radius);
+
+const bg = ctx.createLinearGradient(x, y, x + badgeWidth, y + badgeHeight);
+bg.addColorStop(0, 'rgba(15, 35, 57, 0.91)');
+bg.addColorStop(1, 'rgba(20, 45, 76, 0.82)');
+
+ctx.fillStyle = bg;
+ctx.shadowColor = 'rgba(0, 0, 0, 0.28)';
+ctx.shadowBlur = fontSize * 0.5;
+ctx.shadowOffsetY = fontSize * 0.12;
+ctx.fill();
+
+// Thin gold border
+ctx.shadowColor = 'transparent';
+ctx.shadowBlur = 0;
+ctx.lineWidth = Math.max(1, fontSize * 0.045);
+ctx.strokeStyle = 'rgba(232, 177, 79, 0.85)';
+ctx.stroke();
+
+// Gold accent
+const accentX = x + padX;
+const accentY = y + badgeHeight / 2;
+
+const gold = ctx.createLinearGradient(
+  accentX - accentSize,
+  accentY - accentSize,
+  accentX + accentSize,
+  accentY + accentSize
+);
+gold.addColorStop(0, '#fff0b0');
+gold.addColorStop(0.5, '#e9b64f');
+gold.addColorStop(1, '#b77a20');
+
+ctx.beginPath();
+ctx.arc(accentX + accentSize / 2, accentY, accentSize / 2, 0, Math.PI * 2);
+ctx.fillStyle = gold;
+ctx.fill();
+
+// Store name
+ctx.font = `700 ${fontSize}px Arial, Tahoma, sans-serif`;
+ctx.fillStyle = '#ffffff';
+ctx.textAlign = 'left';
+ctx.textBaseline = 'middle';
+
+ctx.fillText(
+  storeName,
+  accentX + accentSize + gap,
+  accentY,
+  textWidth
+);
+
+ctx.restore();
+
 
     const pathname=new URL(image.currentSrc||image.src,location.href).pathname.toLowerCase();
     const preferredType=pathname.endsWith('.png')||pathname.endsWith('.svg')?'image/png':pathname.endsWith('.webp')?'image/webp':'image/jpeg';
