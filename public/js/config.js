@@ -14,7 +14,7 @@ export const SITE_CONFIG = {
   // الصيغة الدولية من دون + أو مسافات، مثال: 213556277881.
   whatsappNumber: '',
 
-  email: 'atmanammari25@gmail.com',
+  email: 'beloutilpeinture@gmail.com',
 
   // accountName فارغ = يستعمل اسم المتجر تلقائياً.
   // لتغيير اسم حساب منصة بسبب حجز الاسم، اكتب الاسم الجديد في accountName.
