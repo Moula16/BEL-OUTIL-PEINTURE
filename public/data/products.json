@@ -22,7 +22,7 @@
       "sortOrder": 1,
       "image": "/assets/products/BRIEND GLITTER 30G.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/BRIEND GLITTER 30G.png",
       "familyId": "fam-001",
       "variantLabel": "30G"
@@ -46,7 +46,7 @@
       "sortOrder": 2,
       "image": "/assets/products/GRATOIRE INOX ARONDE N10.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N10.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N10"
@@ -70,7 +70,7 @@
       "sortOrder": 3,
       "image": "/assets/products/GRATOIRE INOX ARONDE N12.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N12.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N12"
@@ -94,7 +94,7 @@
       "sortOrder": 4,
       "image": "/assets/products/GRATOIRE INOX ARONDE N14.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N14.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N14"
@@ -118,7 +118,7 @@
       "sortOrder": 5,
       "image": "/assets/products/GRATOIRE INOX ARONDE N16.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N16.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N16"
@@ -142,7 +142,7 @@
       "sortOrder": 6,
       "image": "/assets/products/GRATOIRE INOX ARONDE N18.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N18.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N18"
@@ -167,7 +167,7 @@
       "sortOrder": 7,
       "image": "/assets/products/GRATOIRE INOX ARONDE N20.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N20.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N20"
@@ -191,7 +191,7 @@
       "sortOrder": 8,
       "image": "/assets/products/GRATOIRE INOX ARONDE N22.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N22.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N22"
@@ -215,7 +215,7 @@
       "sortOrder": 9,
       "image": "/assets/products/GRATOIRE INOX ARONDE N24.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N24.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N24"
@@ -239,7 +239,7 @@
       "sortOrder": 10,
       "image": "/assets/products/GRATOIRE INOX ARONDE N25.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N25.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N25"
@@ -263,7 +263,7 @@
       "sortOrder": 11,
       "image": "/assets/products/GRATOIRE INOX ARONDE N30.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N30.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N30"
@@ -287,7 +287,7 @@
       "sortOrder": 12,
       "image": "/assets/products/GRATOIRE INOX ARONDE N35.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N35.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N35"
@@ -311,7 +311,7 @@
       "sortOrder": 13,
       "image": "/assets/products/GRATOIRE INOX ARONDE N40.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N40.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N40"
@@ -335,7 +335,7 @@
       "sortOrder": 14,
       "image": "/assets/products/GRATOIRE INOX ARONDE N45.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N45.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N45"
@@ -359,7 +359,7 @@
       "sortOrder": 15,
       "image": "/assets/products/GRATOIRE INOX ARONDE N50.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N50.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N50"
@@ -383,7 +383,7 @@
       "sortOrder": 16,
       "image": "/assets/products/GRATOIRE INOX ARONDE N60.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX ARONDE N60.jpeg",
       "familyId": "fam-002",
       "variantLabel": "N60"
@@ -407,7 +407,7 @@
       "sortOrder": 17,
       "image": "/assets/products/GRATOIRE INOX POINTE N25.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX POINTE N25 (2).jpeg",
       "familyId": "fam-003",
       "variantLabel": "N25"
@@ -431,7 +431,7 @@
       "sortOrder": 18,
       "image": "/assets/products/GRATOIRE INOX POINTE N40.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX POINTE N40 (2).jpeg",
       "familyId": "fam-003",
       "variantLabel": "N40"
@@ -455,7 +455,7 @@
       "sortOrder": 19,
       "image": "/assets/products/GRATOIRF INOX POINTE N60.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRF INOX POINTE N60.jpeg",
       "familyId": "fam-003",
       "variantLabel": "N60"
@@ -479,7 +479,7 @@
       "sortOrder": 20,
       "image": "/assets/products/GRATOIRE INOX PM 1.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM 1.jpeg",
       "familyId": "fam-004",
       "variantLabel": "1"
@@ -503,7 +503,7 @@
       "sortOrder": 21,
       "image": "/assets/products/GRATOIRE INOX PM 1.5.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM 1.5.jpeg",
       "familyId": "fam-004",
       "variantLabel": "1.5"
@@ -527,7 +527,7 @@
       "sortOrder": 22,
       "image": "/assets/products/GRATOIRE INOX PM 2.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM 2.jpeg",
       "familyId": "fam-004",
       "variantLabel": "2"
@@ -551,7 +551,7 @@
       "sortOrder": 23,
       "image": "/assets/products/GRATOIRE INOX PM 2.5.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM 2.5.jpeg",
       "familyId": "fam-004",
       "variantLabel": "2.5"
@@ -575,7 +575,7 @@
       "sortOrder": 24,
       "image": "/assets/products/GRATOIRE INOX PM 3.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM 3.jpeg",
       "familyId": "fam-004",
       "variantLabel": "3"
@@ -599,7 +599,7 @@
       "sortOrder": 25,
       "image": "/assets/products/GRATOIRE INOX PM 4.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM 4.jpeg",
       "familyId": "fam-004",
       "variantLabel": "4"
@@ -623,7 +623,7 @@
       "sortOrder": 26,
       "image": "/assets/products/GRATOIRE INOX PM 5.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM 5.jpeg",
       "familyId": "fam-004",
       "variantLabel": "5"
@@ -647,7 +647,7 @@
       "sortOrder": 27,
       "image": "/assets/products/GRATOIRE INOX PM 6.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM 6.jpeg",
       "familyId": "fam-004",
       "variantLabel": "6"
@@ -671,7 +671,7 @@
       "sortOrder": 28,
       "image": "/assets/products/GRATOIRE INOX PM MILTIUSAGE.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRE INOX PM MILTIUSAGE.jpeg",
       "familyId": "fam-004",
       "variantLabel": "MILTIUSAGE"
@@ -695,7 +695,7 @@
       "sortOrder": 29,
       "image": "/assets/products/GRATOIRF INOX PM MILTIUSAGE MAUVE.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/GRATOIRF INOX PM MILTIUSAGE MAUVE.jpeg",
       "familyId": "fam-004",
       "variantLabel": "MILTIUSAGE MAUVE"
@@ -719,7 +719,7 @@
       "sortOrder": 30,
       "image": "/assets/products/LISSEUSE INOX GM 25CM.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/LISSEUSE INOX GM 25CM.jpeg",
       "familyId": "fam-005",
       "variantLabel": "25 CM"
@@ -743,7 +743,7 @@
       "sortOrder": 31,
       "image": "/assets/products/LISSEUSE INOX GM 40 CM.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/LISSEUSE INOX GM 40 CM.jpeg",
       "familyId": "fam-005",
       "variantLabel": "40 CM"
@@ -767,7 +767,7 @@
       "sortOrder": 32,
       "image": "/assets/products/LISSEUSE INOX GM 60CM.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/LISSEUSE INOX GM 60CM.jpeg",
       "familyId": "fam-005",
       "variantLabel": "60 CM"
@@ -791,7 +791,7 @@
       "sortOrder": 33,
       "image": "/assets/products/LISSEUSE INOX GM 80CM.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/LISSEUSE INOX GM 80CM.jpeg",
       "familyId": "fam-005",
       "variantLabel": "80 CM"
@@ -815,7 +815,7 @@
       "sortOrder": 34,
       "image": "/assets/products/LISSEUSE PLASTIQUE (KHAYAL).webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/LISSEUSE PLASTIQUE (KHAYAL).jpeg",
       "familyId": "fam-006",
       "variantLabel": ""
@@ -839,7 +839,7 @@
       "sortOrder": 35,
       "image": "/assets/products/PINCEAU BEL N 38.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 38.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 38"
@@ -863,7 +863,7 @@
       "sortOrder": 36,
       "image": "/assets/products/PINCEAU BEL N 50.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 50.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 50"
@@ -887,7 +887,7 @@
       "sortOrder": 37,
       "image": "/assets/products/PINCEAU BEL N 63.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 63.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 63"
@@ -911,7 +911,7 @@
       "sortOrder": 38,
       "image": "/assets/products/PINCEAU BEL N 75.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 75.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 75"
@@ -935,7 +935,7 @@
       "sortOrder": 39,
       "image": "/assets/products/PINCEAU BEL N 100.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 100.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 100"
@@ -959,7 +959,7 @@
       "sortOrder": 40,
       "image": "/assets/products/PINCEAU BEL N 25 now.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 25 now.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 25 now"
@@ -983,7 +983,7 @@
       "sortOrder": 41,
       "image": "/assets/products/PINCEAU BEL N 38 now.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 38 now.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 38 now"
@@ -1007,7 +1007,7 @@
       "sortOrder": 42,
       "image": "/assets/products/PINCEAU BEL N 50 now.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 50 now.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 50 now"
@@ -1031,7 +1031,7 @@
       "sortOrder": 43,
       "image": "/assets/products/PINCEAU BEL N 63now.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 63now.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 63 now"
@@ -1055,7 +1055,7 @@
       "sortOrder": 44,
       "image": "/assets/products/PINCEAU BEL N 75 now.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU BEL N 75 now.jpeg",
       "familyId": "fam-007",
       "variantLabel": "N 75 now"
@@ -1079,7 +1079,7 @@
       "sortOrder": 45,
       "image": "/assets/products/PINCEAU SABLI 70.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU SABLI 70.jpeg",
       "familyId": "fam-008",
       "variantLabel": "70"
@@ -1103,7 +1103,7 @@
       "sortOrder": 46,
       "image": "/assets/products/PINCEAU SABLI 100.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/PINCEAU SABLI 100.jpeg",
       "familyId": "fam-008",
       "variantLabel": "100"
@@ -1127,7 +1127,7 @@
       "sortOrder": 47,
       "image": "/assets/products/ROULEAU A ENRUIRE.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/ROULEAU A ENRUIRE.jpeg",
       "familyId": "fam-009",
       "variantLabel": ""
@@ -1151,7 +1151,7 @@
       "sortOrder": 48,
       "image": "/assets/products/ROULEAU SATINE 20 CM.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/ROULEAU SATINE 20 CM.jpeg",
       "familyId": "fam-010",
       "variantLabel": "20 CM"
@@ -1175,7 +1175,7 @@
       "sortOrder": 49,
       "image": "/assets/products/ROULEAU SATINE 23 CM.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/ROULEAU SATINE 23 CM.jpeg",
       "familyId": "fam-010",
       "variantLabel": "23 CM"
@@ -1199,7 +1199,7 @@
       "sortOrder": 50,
       "image": "/assets/products/ROULEAU VINYLE 20 CM.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/ROULEAU VINYLE 20 CM.jpeg",
       "familyId": "fam-011",
       "variantLabel": "20 CM"
@@ -1223,7 +1223,7 @@
       "sortOrder": 51,
       "image": "/assets/products/ROULEAU VINYLE 23 CM.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/ROULEAU VINYLE 23 CM.jpeg",
       "familyId": "fam-011",
       "variantLabel": "23 CM"
@@ -1247,7 +1247,7 @@
       "sortOrder": 52,
       "image": "/assets/products/ROULEAU LAQU.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/ROULEAU LAQU.jpeg",
       "familyId": "fam-012",
       "variantLabel": ""
@@ -1271,7 +1271,7 @@
       "sortOrder": 53,
       "image": "/assets/products/SUPPOT LISSEUSE END.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/SUPPOT LISSEUSE END.jpeg",
       "familyId": "fam-013",
       "variantLabel": ""
@@ -1295,7 +1295,7 @@
       "sortOrder": 54,
       "image": "/assets/products/MONT 50 CM DOREE.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/MONT 50 CM DOREE.jpg",
       "familyId": "fam-014",
       "variantLabel": "50 CM DOREE"
@@ -1319,7 +1319,7 @@
       "sortOrder": 55,
       "image": "/assets/products/MONT 80CM -DOREE.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/MONT 80CM -DOREE.jpeg",
       "familyId": "fam-014",
       "variantLabel": "80 CM DOREE"
@@ -1343,7 +1343,7 @@
       "sortOrder": 56,
       "image": "/assets/products/MONT 100 CM -DOREE.webp",
       "imageIsTemporary": false,
-      "publishState": "draft",
+      "publishState": "published",
       "originalImage": "local-private/originals/products/MONT 100 CM -DOREE.jpeg",
       "familyId": "fam-014",
       "variantLabel": "100 CM DOREE"
@@ -1368,7 +1368,7 @@
       "image": "/assets/products/MONT 80CM -BLACK.webp",
       "originalImage": "local-private/originals/products/MONT 80CM -BLACK.jpeg",
       "imageIsTemporary": false,
-      "publishState": "draft"
+      "publishState": "published"
     },
     {
       "id": "product-060",
@@ -1390,7 +1390,7 @@
       "image": "/assets/products/MONT 80CM SILVER.webp",
       "originalImage": "local-private/originals/products/MONT 80CM SILVER.jpeg",
       "imageIsTemporary": false,
-      "publishState": "draft"
+      "publishState": "published"
     },
     {
       "id": "product-061",
@@ -1412,7 +1412,7 @@
       "image": "/assets/products/MONT 100 CM -BLACK.webp",
       "originalImage": "local-private/originals/products/MONT 100 CM -BLACK.jpeg",
       "imageIsTemporary": false,
-      "publishState": "draft"
+      "publishState": "published"
     },
     {
       "id": "product-062",
@@ -1434,7 +1434,7 @@
       "image": "/assets/products/MONT 100 CM -SILVER.webp",
       "originalImage": "local-private/originals/products/MONT 100 CM -SILVER.jpeg",
       "imageIsTemporary": false,
-      "publishState": "draft"
+      "publishState": "published"
     },
     {
       "id": "product-063",
@@ -1456,7 +1456,7 @@
       "image": "/assets/products/MONT 50 CM BLACK.webp",
       "originalImage": "local-private/originals/products/MONT 50 CM BLACK.jpeg",
       "imageIsTemporary": false,
-      "publishState": "draft"
+      "publishState": "published"
     },
     {
       "id": "product-064",
@@ -1478,7 +1478,7 @@
       "image": "/assets/products/MONT 50 CM SILVER.webp",
       "originalImage": "local-private/originals/products/MONT 50 CM SILVER.jpeg",
       "imageIsTemporary": false,
-      "publishState": "draft"
+      "publishState": "published"
     }
   ],
   "categories": [
@@ -1639,5 +1639,5 @@
       "sortOrder": 14
     }
   ],
-  "catalogVersion": "2026-12-07T22:22:03.515Z"
+  "catalogVersion": "2026-12-11T16:09:58.408Z"
 }
